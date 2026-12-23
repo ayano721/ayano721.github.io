@@ -241,6 +241,13 @@ a:hover {
   color: #0f2f6e;
 }
 
+.pub-links a.link-disabled,
+.pub-links a.link-disabled:hover {
+  color: #9aa3b2;
+  cursor: default;
+  pointer-events: none;
+}
+
 .bullet-list {
   padding-left: 1.1rem;
   color: #444;
